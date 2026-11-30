@@ -1,0 +1,35 @@
+# Copie ce fichier en config.toml et adapte-le. config.toml n'est JAMAIS publié (voir .gitignore).
+# Aucun mot de passe ici : ils sont dans le Trousseau macOS.
+
+[moi]
+signature = "Prénom"     # signature des demandes (le minimum nécessaire : prénom, ou prénom + nom)
+nom = ""
+residence = "IT"         # pays de résidence : détermine l'autorité de plainte (IT = Garante, FR = CNIL…)
+
+[langues]
+# Domaines dont le mail doit partir en français / italien (sinon : selon l'extension .fr / .it, sinon anglais)
+fr = []
+it = []
+
+[protection]
+# Services auxquels on ne touche JAMAIS (aucune demande envoyée), sous-domaines compris.
+domaines = []            # exemple : ["mabanque.fr", "monemployeur.com"]
+
+[envoi]
+max_par_jour = 20
+min_par_jour = 10
+delai_min_minutes = 20
+delai_max_minutes = 90
+heure_debut = 9          # heure locale (Europe/Rome dans le code, à adapter)
+heure_fin = 18
+jours = ["lun", "mar", "mer", "jeu", "ven"]
+
+[suivi]
+relance_jours = 20
+delai_legal_jours = 30
+
+# Serveurs IMAP (lecture). Mot de passe d'application obligatoire (Gmail, iCloud, Outlook).
+[imap]
+gmail = "imap.gmail.com"
+outlook = "outlook.office365.com"
+icloud = "imap.mail.me.com"
