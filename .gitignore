@@ -1,0 +1,20 @@
+# Données personnelles et sensibles : JAMAIS dans le dépôt
+config.toml
+data/
+rapports/
+exports_proton/
+publication/
+*.db
+*.sqlite
+*.log
+*.csv
+*.eml
+*.mbox
+contacts_brut.txt
+
+# Environnement local
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
